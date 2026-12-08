@@ -1,0 +1,90 @@
+export const EVENTS_CONFIG = [
+  { id: 'wedding',     name: 'Wedding Memories',     description: 'Sacred rituals, joyful ceremonies, and timeless wedding celebrations.',          image: '/wedding C.png' },
+  { id: 'puberty',     name: 'Puberty Memories',     description: 'Traditional coming-of-age ceremonies captured with grace and respect.',           image: '/puberty C.png' },
+  { id: 'maternity',   name: 'Maternity Memories',   description: 'Gentle portraits celebrating motherhood and the anticipation of new life.',        image: '/maternity C.png' },
+  { id: 'newborn',     name: 'Newborn Memories',     description: 'Tender early-days keepsakes of your little one in calm comfort.',                 image: '/new born C.png' },
+  { id: 'family',      name: 'Family Memories',      description: 'Warm multi-generational portraits and candid moments together.',                  image: '/family C.png' },
+  { id: 'celebration', name: 'Celebration Memories', description: 'Birthdays, anniversaries, and milestones filled with warmth and laughter.',       image: '/Celebration  C.png' },
+  { id: 'academic',    name: 'Academic Memories',    description: 'Graduations, convocations, and proud educational milestones.',                    image: '/acadamic C.png' },
+  { id: 'corporate',   name: 'Corporate Memories',   description: 'Conferences, leadership summits, and milestone company events.',                  image: '/corperate C.png' },
+  { id: 'festival',    name: 'Festival Memories',    description: 'Vibrant cultural gatherings, pujas, and festive family traditions.',              image: '/Ganesh Chaturthi C.png' },
+];
+
+export const SERVICES_CONFIG = [
+  { id: 'traditional-photo',   name: 'Traditional Photography',          icon: 'photo_camera',        description: 'Classic, posed coverage of every ceremony, ritual, and family group.' },
+  { id: 'traditional-video',   name: 'Traditional Videography',          icon: 'videocam',            description: 'Complete chronological video recording of your event from start to finish.' },
+  { id: 'candid-photo',        name: 'Candid Photography',               icon: 'auto_awesome',        description: 'Unscripted, emotional storytelling capturing genuine expressions and details.' },
+  { id: 'candid-video',        name: 'Candid Videography',               icon: 'movie_filter',        description: 'Artistic documentary-style video focused on natural moments and atmosphere.' },
+  { id: 'cinematic-film',      name: 'Cinematic Wedding Film',           icon: 'theaters',            description: 'Richly colour-graded, narrative-driven film crafted like a timeless short feature.' },
+  { id: 'drone-shots',         name: 'Drone / Helicopter Shots',         icon: 'flight',              description: 'Sweeping aerial perspectives of your venue, processions, and outdoor gatherings.' },
+  { id: 'led-board',           name: 'LED Board Services',               icon: 'tv',                  description: 'High-clarity venue LED display screens for live ceremony viewing and reels.' },
+  { id: 'pre-wedding',         name: 'Pre-Wedding Photography',          icon: 'favorite',            description: 'Styled romantic couple session at scenic locations ahead of the main day.' },
+  { id: 'live-streaming',      name: 'Live Event Streaming',             icon: 'cast',                description: 'Private, reliable multi-camera broadcast for loved ones joining remotely.' },
+  { id: 'album-design',        name: 'Album Design & Printing',          icon: 'menu_book',           description: 'Bespoke layflat heirloom albums curated and printed on archival paper.' },
+  { id: 'photo-frames',        name: 'Photo Frame Collections',          icon: 'filter_frames',       description: 'Museum-grade framed prints ready to display in your home.' },
+  { id: 'highlight-videos',    name: 'Event Highlight Videos',           icon: 'play_circle',         description: 'Crisp, shareable highlight reels set to curated music.' },
+  { id: 'couple-portrait',     name: 'Couple Portrait Photography',      icon: 'portrait',            description: 'Editorial portrait sessions celebrating connection, attire, and light.' },
+  { id: 'instant-prints',      name: 'Instant Photography / On-Spot Prints', icon: 'print',          description: 'Immediate on-venue photo prints for guests to take home as keepsakes.' },
+  { id: 'maternity-portrait',  name: 'Maternity Photography',            icon: 'pregnant_woman',      description: 'Soft, flattering portrait sessions tailored for expectant mothers.' },
+  { id: 'newborn-portrait',    name: 'Newborn Photography',              icon: 'child_care',          description: 'Gentle, unhurried studio or home sessions designed around baby comfort.' },
+  { id: 'family-portrait',     name: 'Family Portrait Photography',      icon: 'groups',              description: 'Guided multi-generational portraits balancing classic posing and warmth.' },
+  { id: 'corporate-photo',     name: 'Event Photography',                icon: 'business_center',     description: 'Polished coverage of keynotes, panels, networking, and brand moments.' },
+  { id: 'corporate-video',     name: 'Event Videography',                icon: 'video_camera_front',  description: 'Crisp multi-angle audio and video capture for talks and summits.' },
+];
+
+export const EVENT_RECOMMENDED = {
+  wedding:     ['traditional-photo', 'traditional-video', 'candid-photo', 'candid-video', 'cinematic-film', 'drone-shots', 'led-board'],
+  puberty:     ['traditional-photo', 'traditional-video', 'candid-photo', 'album-design', 'highlight-videos', 'led-board'],
+  maternity:   ['maternity-portrait', 'couple-portrait', 'candid-photo', 'photo-frames', 'album-design'],
+  newborn:     ['newborn-portrait', 'traditional-photo', 'album-design', 'photo-frames'],
+  family:      ['family-portrait', 'candid-photo', 'traditional-photo', 'album-design', 'photo-frames'],
+  celebration: ['candid-photo', 'traditional-photo', 'highlight-videos', 'instant-prints', 'led-board'],
+  academic:    ['traditional-photo', 'candid-photo', 'photo-frames', 'highlight-videos'],
+  corporate:   ['corporate-photo', 'corporate-video', 'live-streaming', 'led-board', 'highlight-videos'],
+  festival:    ['traditional-photo', 'candid-photo', 'traditional-video', 'drone-shots', 'highlight-videos'],
+};
+
+export const FEATURES_CONFIG = [
+  { id: 'led-wall',          name: 'LED Wall / Display Setup',      icon: 'monitor',          description: 'Large-format venue LED walls for seamless live feeds and photo montages.' },
+  { id: 'stage-setup',       name: 'Stage Photography Setup',       icon: 'lightbulb',        description: 'Studio-grade stage lighting rigs for crisp, flattering portraits on stage.' },
+  { id: 'crane-jib',         name: 'Crane / Jib Camera Coverage',   icon: 'videocam',         description: 'Sweeping elevated camera movements across grand mandaps and halls.' },
+  { id: 'drone-cinema',      name: 'Drone Cinematography',          icon: 'flight_takeoff',   description: 'Stabilised 4K aerial cinematography for dramatic venue reveals.' },
+  { id: 'live-stream-feat',  name: 'Live Event Streaming',          icon: 'podcasts',         description: 'Dedicated private streaming link with crisp audio for distant family.' },
+  { id: 'same-day-delivery', name: 'Same-Day Photo Delivery',       icon: 'bolt',             description: 'Curated same-day digital gallery ready to share before the night ends.' },
+  { id: 'premium-album',     name: 'Premium Photo Album',           icon: 'auto_stories',     description: 'Hand-bound archival album with linen or velvet cover finishes.' },
+  { id: 'custom-frames',     name: 'Custom Photo Frames',           icon: 'crop_original',    description: 'Bespoke wooden and antique-gold frames tailored to your interiors.' },
+  { id: 'teaser-video',      name: 'Event Teaser Video',            icon: 'movie',            description: 'Fast-turnaround atmospheric teaser film capturing the event essence.' },
+  { id: 'full-film',         name: 'Full-Length Event Film',        icon: 'hd',               description: 'Comprehensive documentary-length edit preserving every speech and ritual.' },
+  { id: 'instant-printing',  name: 'Instant Photo Printing',        icon: 'local_printshop',  description: 'On-site print booth delivering crisp guest portraits in moments.' },
+  { id: 'custom-gifts',      name: 'Customised Photo Gifts',        icon: 'card_giftcard',    description: 'Personalised photo keepsakes and thank-you cards for your guests.' },
+];
+
+export const PACKAGES_CONFIG = [
+  {
+    id: 'budget', name: 'Budget', icon: 'spa', featured: false,
+    description: 'Essential photography and videography coverage for your special occasion.',
+    highlights: ['Core event photography coverage', 'Essential video documentation', 'Digital gallery delivery', 'Dedicated studio coordination'],
+  },
+  {
+    id: 'premium', name: 'Premium', icon: 'workspace_premium', featured: false,
+    description: 'Enhanced event coverage with a balanced collection of photography and video deliverables.',
+    highlights: ['Traditional & candid photography', 'Balanced video & highlight edit', 'Curated online gallery', 'Heirloom album design option'],
+  },
+  {
+    id: 'elite', name: 'Elite', icon: 'diamond', featured: false,
+    description: 'Advanced creative coverage with premium photography and cinematic deliverables.',
+    highlights: ['Expanded multi-artist crew', 'Cinematic storytelling edit', 'Creative portrait sessions', 'Priority post-production'],
+  },
+  {
+    id: 'luxury', name: 'Luxury', icon: 'crown', featured: true,
+    description: 'An exclusive photography experience with comprehensive coverage and premium deliverables.',
+    highlights: ['Signature lead creative team', 'Full Cinematic & documentary suite', 'Bespoke heirloom presentation', 'Dedicated Relationship Manager'],
+  },
+];
+
+export const BUDGETS_CONFIG = [
+  { id: '25k-50k',    label: '₹25,000 – ₹50,000',      tier: 'Essential Investment' },
+  { id: '50k-100k',   label: '₹50,000 – ₹1,00,000',    tier: 'Balanced Investment' },
+  { id: '100k-200k',  label: '₹1,00,000 – ₹2,00,000',  tier: 'Signature Investment' },
+  { id: '200k-300k',  label: '₹2,00,000 – ₹3,00,000',  tier: 'Bespoke Investment' },
+];
