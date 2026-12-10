@@ -12,16 +12,16 @@ export default function PageHeader({ path }) {
   const info = STEP_HEADINGS[path];
   if (!info) return null;
   return (
-    <div style={{ background: '#FFFFFF', borderBottom: '1px solid #E5E7EB', padding: '20px 32px 24px', textAlign: 'center' }}>
+    <div className="m9-page-header">
       <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
-        <span style={{ width: 28, height: 28, borderRadius: '50%', background: '#F9FAFB', border: '1px solid #E5E7EB', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: '#B88846' }}>
+        <span style={{ width: 28, height: 28, borderRadius: '50%', background: '#F9FAFB', border: '1px solid #E5E7EB', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: '#B88846', flexShrink: 0 }}>
           <span className="material-symbols-outlined" style={{ fontSize: 14 }}>photo_camera</span>
         </span>
         <img src="/memories-9-logo.png" alt="Memories 9" style={{ height: 32, width: 'auto', display: 'block' }} />
       </div>
       <p style={{ fontFamily: "'Inter', sans-serif", fontSize: 10, letterSpacing: '0.2em', textTransform: 'uppercase', color: '#6B7280', marginBottom: 10 }}>Capture. Create. Cherish.</p>
-      <h1 style={{ fontFamily: "'Inter', sans-serif", fontSize: 28, fontWeight: 700, color: '#111827', marginBottom: 6 }}>{info.heading}</h1>
-      <p style={{ fontFamily: "'Inter', sans-serif", fontSize: 13, color: '#6B7280' }}>{info.sub}</p>
+      <h1 className="m9-page-header-title">{info.heading}</h1>
+      <p className="m9-page-header-sub">{info.sub}</p>
     </div>
   );
 }

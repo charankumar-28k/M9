@@ -26,9 +26,9 @@ function Layout({ children }) {
   }, [location.pathname, location.hash]);
 
   return (
-    <div style={{ display: 'flex', minHeight: '100vh', background: '#FFFFFF' }}>
+    <div className="m9-app-shell">
       {!isThankYou && !isLanding && <Sidebar currentPath={location.pathname} />}
-      <div style={{ marginLeft: isThankYou || isLanding ? 0 : 220, flex: 1, overflowY: isLanding ? 'visible' : 'auto' }}>
+      <div className={`m9-main-pane${isThankYou || isLanding ? ' m9-main-pane--full' : ''}`}>
         {!isThankYou && !isLanding && <PageHeader path={location.pathname} />}
         {children}
       </div>

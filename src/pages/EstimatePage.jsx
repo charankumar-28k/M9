@@ -36,8 +36,8 @@ export default function EstimatePage() {
   const featNames = additionalFeatures.map(id => FEATURES_CONFIG.find(f => f.id === id)?.name).filter(Boolean).join(', ') || '—';
 
   return (
-    <div style={{ padding: '28px 32px 40px', width: '100%' }}>
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 340px', gap: 24, alignItems: 'start' }}>
+    <div className="m9-page">
+      <div className="m9-estimate-layout">
         <div>
           <div style={S.budgetList}>
             {BUDGETS_CONFIG.map(b => {
@@ -81,7 +81,7 @@ export default function EstimatePage() {
         </div>
       </div>
 
-      <div style={S.footer}>
+      <div className="m9-footer">
         <button style={S.backBtn} onClick={() => navigate('/deliverables-and-packages')}>
           <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_back</span>
           Back

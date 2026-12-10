@@ -50,13 +50,13 @@ export default function FeaturesPage() {
   function remove(id) { update({ additionalFeatures: additionalFeatures.filter(f => f !== id) }); }
 
   return (
-    <div style={S.page}>
-      <div style={S.topBar}>
+    <div className="m9-page">
+      <div className="m9-topbar">
         <p style={S.sub}>Select any optional enhancements below, or skip directly to choose your package.</p>
         <span style={S.badge}>{additionalFeatures.length} selected (Optional)</span>
       </div>
 
-      <div style={S.grid}>
+      <div className="m9-grid-3" style={{ marginBottom: 24 }}>
         {FEATURES_CONFIG.filter(feat => !HIDDEN_FEATURES.has(feat.id)).map((feat, idx) => {
           const sel = additionalFeatures.includes(feat.id);
           return (
@@ -103,7 +103,7 @@ export default function FeaturesPage() {
           value={specialRequirements} onChange={e => update({ specialRequirements: e.target.value })} />
       </div>
 
-      <div style={S.footer}>
+      <div className="m9-footer">
         <button className="m9-service-btn" style={S.backBtn} onClick={() => navigate('/services')}>
           <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_back</span>
           Back

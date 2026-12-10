@@ -45,13 +45,13 @@ export default function ServicesPage() {
   function remove(id) { update({ services: services.filter(s => s !== id) }); }
 
   return (
-    <div style={S.page}>
-      <div style={S.topBar}>
+    <div className="m9-page">
+      <div className="m9-topbar">
         <h2 style={S.heading}>Photography &amp; Videography Services</h2>
         <span style={S.badge}>{services.length} selected</span>
       </div>
 
-      <div style={S.grid}>
+      <div className="m9-grid-3">
         {ordered.map(({ item: srv, rec }, idx) => {
           const sel = services.includes(srv.id);
           return (
@@ -93,7 +93,7 @@ export default function ServicesPage() {
         })}
       </div>
 
-      <div style={S.footer}>
+      <div className="m9-footer">
         <button className="m9-service-btn" style={S.backBtn} onClick={() => navigate('/#events')}>
           <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_back</span>
           Back

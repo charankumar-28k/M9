@@ -34,8 +34,8 @@ export default function PackagePage() {
   const selected = formData.package;
 
   return (
-    <div style={S.page}>
-      <div style={S.grid}>
+    <div className="m9-page">
+      <div className="m9-grid-packages">
         {PACKAGES_CONFIG.map(pkg => {
           const sel = selected === pkg.id;
           const luxury = pkg.id === 'luxury';
@@ -86,7 +86,7 @@ export default function PackagePage() {
         Each package is tailored to your selected event and services. Our Relationship Manager will confirm the exact deliverables and schedule with you personally.
       </div>
 
-      <div style={S.footer}>
+      <div className="m9-footer">
         <button style={S.backBtn} onClick={() => navigate('/features')}>
           <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_back</span>
           Back

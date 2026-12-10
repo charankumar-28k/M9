@@ -55,11 +55,11 @@ export default function RequirementsPage() {
   }
 
   return (
-    <div style={{ padding: '28px 32px 40px', width: '100%', display: 'flex', flexDirection: 'column', gap: 20 }}>
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20 }}>
+    <div className="m9-page" style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+      <div className="m9-req-grid">
         <Card>
           <CardHeader title="1. Event Details" onEdit={() => navigate('/#events')} />
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 16px', fontFamily: "'Inter', sans-serif", fontSize: 12 }}>
+          <div className="m9-req-kv" style={{ fontFamily: "'Inter', sans-serif", fontSize: 12 }}>
             {[['Selected Event', evObj?.name], ['Event Date', c.eventDate], ['Event Location', c.eventLocation], ['Event Venue', c.venue]].map(([k, v]) => (
               <div key={k}><div style={{ color: '#6B7280', marginBottom: 2 }}>{k}</div><div style={{ fontWeight: 600, color: '#111827' }}>{v || '—'}</div></div>
             ))}
@@ -106,7 +106,7 @@ export default function RequirementsPage() {
 
       <Card>
         <CardHeader title="6. Customer Information" onEdit={() => navigate('/customer-details')} />
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '8px 16px', fontFamily: "'Inter', sans-serif", fontSize: 12 }}>
+        <div className="m9-req-customer" style={{ fontFamily: "'Inter', sans-serif", fontSize: 12 }}>
           {[['Full Name', c.fullName], ['Mobile Number', c.mobile], ['Email Address', c.email]].map(([k, v]) => (
             <div key={k}><div style={{ color: '#6B7280', marginBottom: 2 }}>{k}</div><div style={{ fontWeight: 600, color: '#111827' }}>{v || '—'}</div></div>
           ))}
@@ -133,7 +133,7 @@ export default function RequirementsPage() {
         </button>
       </div>
 
-      <div style={{ borderTop: '1px solid #E5E7EB', padding: '20px 0 0' }}>
+      <div className="m9-footer">
         <button style={{ display: 'inline-flex', alignItems: 'center', gap: 6, padding: '10px 20px', borderRadius: 8, background: '#FFFFFF', color: '#111827', fontFamily: "'Inter', sans-serif", fontSize: 14, fontWeight: 500, border: '1px solid #E5E7EB', cursor: 'pointer' }}
           onClick={() => navigate('/customer-details')}>
           <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_back</span>

@@ -57,13 +57,13 @@ export default function CustomerDetailsPage() {
   }
 
   return (
-    <div style={{ padding: '28px 32px 40px', width: '100%' }}>
+    <div className="m9-page">
       <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: 16 }}>
         <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 12, color: '#BA1A1A' }}>* indicates required field</span>
       </div>
 
-      <div style={{ background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 12, padding: '28px 24px', boxShadow: '0 1px 4px rgba(0,0,0,0.05)' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px 24px' }}>
+      <div style={{ background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 12, padding: '24px 20px', boxShadow: '0 1px 4px rgba(0,0,0,0.05)' }}>
+        <div className="m9-form-grid">
           <Field label="Full Name" required error={errors.fullName}>
             <input style={inputStyle(errors.fullName)} type="text" placeholder="e.g. Ananya Krishnan" value={c.fullName} onChange={e => set('fullName', e.target.value)} />
           </Field>
@@ -103,7 +103,7 @@ export default function CustomerDetailsPage() {
         </div>
       </div>
 
-      <div style={{ marginTop: 32, borderTop: '1px solid #E5E7EB', padding: '20px 0 0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+      <div className="m9-footer">
         <button style={{ display: 'inline-flex', alignItems: 'center', gap: 6, padding: '10px 20px', borderRadius: 8, background: '#FFFFFF', color: '#111827', fontFamily: "'Inter', sans-serif", fontSize: 14, fontWeight: 500, border: '1px solid #E5E7EB', cursor: 'pointer' }}
           onClick={() => navigate('/estimation')}>
           <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_back</span>

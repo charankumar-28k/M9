@@ -31,7 +31,7 @@ function Cart({ onClose }) {
       {/* Backdrop */}
       <div onClick={onClose} style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.25)', zIndex: 90 }} />
       {/* Panel */}
-      <div style={{ position: 'fixed', top: 0, right: 0, width: 320, height: '100vh', background: '#FFFFFF', borderLeft: '1px solid #E5E7EB', zIndex: 100, display: 'flex', flexDirection: 'column', boxShadow: '-4px 0 24px rgba(0,0,0,0.08)' }}>
+      <div className="m9-cart-drawer">
         {/* Header */}
         <div style={{ padding: '20px 20px 16px', borderBottom: '1px solid #E5E7EB', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -100,17 +100,12 @@ export default function FloatingCart() {
   return (
     <>
       <button
+        className="m9-cart-fab"
         onClick={() => setCartOpen(true)}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
         title="View Cart"
         style={{
-          position: 'fixed',
-          right: 30,
-          bottom: 110,
-          zIndex: 1000,
-          width: 56,
-          height: 56,
           borderRadius: '50%',
           background: hovered ? '#A07535' : '#B88846',
           border: 'none',

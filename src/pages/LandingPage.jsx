@@ -305,9 +305,9 @@ export default function LandingPage() {
         </div>
       </main>
 
-      <section id="events" ref={eventsRef} style={{ background: '#FFFFFF', minHeight: '100vh', display: 'flex' }}>
+      <section id="events" ref={eventsRef} className="m9-events-section">
         <Sidebar currentPath="/#events" sticky />
-        <div style={{ flex: 1, minWidth: 0 }}>
+        <div className="m9-events-content">
           <PageHeader path="/event-booking-experience" />
           <EventPage />
         </div>

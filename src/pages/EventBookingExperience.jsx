@@ -525,7 +525,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         return (
           '<section aria-labelledby="event-question">' +
             '<h2 id="event-question" class="font-headline text-headline-md text-dark-roast-charcoal mb-gutter-lg" data-design-text-token="headline-md">What is your special occasion?</h2>' +
-            '<div class="grid grid-cols-2 md:grid-cols-3 gap-gutter-md md:gap-gutter-lg items-stretch">' +
+            '<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-gutter-md md:gap-gutter-lg items-stretch">' +
               cardsHtml +
             '</div>' +
           '</section>'
@@ -738,7 +738,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           return (
             '<div role="button" tabindex="0" data-action="select-budget" data-budget-id="' + b.id + '" aria-pressed="' + (isSelected ? 'true' : 'false') + '" ' +
-            'class="rounded-lg p-gutter-lg shadow-sm hover:-translate-y-0.5 transition-transform duration-state-change cursor-pointer flex items-center justify-between gap-gutter-md ' + cardStyle + '">' +
+            'class="rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm hover:-translate-y-0.5 transition-transform duration-state-change cursor-pointer flex items-center justify-between gap-gutter-sm sm:gap-gutter-md ' + cardStyle + '">' +
               '<div class="flex items-center gap-gutter-md">' +
                 '<span class="w-10 h-10 rounded-full bg-warm-champagne-beige text-deep-espresso-brown inline-flex items-center justify-center shrink-0" aria-hidden="true">' +
                   '<span class="material-symbols-outlined text-title-md">account_balance_wallet</span>' +
@@ -825,8 +825,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
 
         return (
-          '<section class="bg-pure-white border border-soft-sand-beige rounded-lg p-gutter-lg md:p-gutter-xl shadow-sm">' +
-            '<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">' +
+          '<section class="bg-pure-white border border-soft-sand-beige rounded-lg p-gutter-md sm:p-gutter-lg md:p-gutter-xl shadow-sm">' +
+            '<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md sm:gap-gutter-lg">' +
               inputField('cust-fullName', 'fullName', 'Full Name', 'text', c.fullName, 'e.g. Ananya Krishnan', true, '') +
               inputField('cust-mobile', 'mobile', 'Mobile Number', 'tel', c.mobile, 'e.g. 9876543210', true, 'inputmode="numeric" maxlength="14"') +
               inputField('cust-email', 'email', 'Email Address', 'email', c.email, 'e.g. ananya@example.com', true, 'inputmode="email"') +
@@ -1083,9 +1083,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         elNavFooter.classList.remove('hidden');
 
         if (currentStep === 1) {
-          elBtnBack.classList.add('invisible');
+          elBtnBack.classList.add('hidden');
         } else {
-          elBtnBack.classList.remove('invisible');
+          elBtnBack.classList.remove('hidden');
         }
 
         if (currentStep === 7) {

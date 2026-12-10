@@ -14,7 +14,7 @@ export default function ThankYouPage() {
   const budgetLabel = BUDGETS_CONFIG.find(b => b.id === budget)?.label || '—';
 
   return (
-    <div style={{ padding: '40px 24px', maxWidth: 680, margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 24 }}>
+    <div className="m9-ty-page">
       <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
         <div style={{ width: 48, height: 48, borderRadius: '50%', background: '#F9FAFB', border: `2px solid ${GOLD}`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
           <span className="material-symbols-outlined" style={{ fontSize: 24, color: '#111827' }}>photo_camera</span>
@@ -36,7 +36,7 @@ export default function ThankYouPage() {
       </p>
 
       <div style={{ width: '100%', background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 12, padding: '20px 24px' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px 24px' }}>
+        <div className="m9-ty-grid">
           <div>
             <div style={{ fontFamily: "'Inter', sans-serif", fontSize: 11, fontWeight: 500, color: '#6B7280', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: 4 }}>Enquiry Reference Number</div>
             <div style={{ fontFamily: "'Inter', sans-serif", fontSize: 18, fontWeight: 700, color: '#111827' }}>M9-2026-7492A</div>

@@ -33,8 +33,8 @@ export default function EventPage() {
   };
 
   return (
-    <div style={S.page}>
-      <div style={S.grid}>
+    <div className="m9-page">
+      <div className="m9-grid-events">
         {EVENTS_CONFIG.map(ev => (
           <div
             key={ev.id}
