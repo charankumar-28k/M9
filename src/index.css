@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Oswald:wght@600&family=Figtree:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block');
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -6,8 +6,11 @@
 html { scroll-behavior: smooth; }
 html, body, #root { height: 100%; }
 
+body, input, button, select, textarea {
+  font-family: 'Inter', sans-serif;
+}
+
 body {
-  font-family: 'Poppins', sans-serif;
   background: #FFFFFF;
   color: #111827;
   -webkit-font-smoothing: antialiased;
@@ -50,16 +53,21 @@ iframe::-webkit-scrollbar { display: none; }
   color: #FFFFFF;
 }
 .m9-landing-header .m9-logo {
-  font: 600 28px "Cormorant Garamond", Georgia, serif;
+  display: inline-flex;
+  align-items: center;
   text-decoration: none;
-  letter-spacing: .02em;
-  color: inherit;
+}
+.m9-landing-header .m9-logo-img {
+  height: 38px;
+  width: auto;
+  display: block;
+  filter: brightness(0) invert(1) drop-shadow(0 1px 6px rgba(0, 0, 0, 0.55));
 }
 .m9-landing-header nav {
   display: flex;
   gap: 26px;
   font-size: 15px;
-  font-family: Figtree, system-ui, sans-serif;
+  font-family: 'Inter', sans-serif;
 }
 .m9-landing-header nav a {
   text-decoration: none;
@@ -84,7 +92,7 @@ iframe::-webkit-scrollbar { display: none; }
   overflow: hidden;
   background: #141414;
   color: #fff;
-  font-family: Figtree, system-ui, sans-serif;
+  font-family: 'Inter', sans-serif;
 }
 .m9-hero .m9-bg,
 .m9-hero .m9-ov {
@@ -130,9 +138,9 @@ iframe::-webkit-scrollbar { display: none; }
 }
 .m9-hero .m9-txt h1 {
   margin: 0 0 16px;
-  font: 600 clamp(44px, 6.2vw, 92px)/.95 Oswald, "Arial Narrow", Impact, sans-serif;
+  font: 700 clamp(42px, 5.6vw, 82px)/.98 'Inter', sans-serif;
   text-transform: uppercase;
-  letter-spacing: .005em;
+  letter-spacing: -0.02em;
 }
 .m9-hero .m9-desc {
   margin: 0 0 24px;
@@ -232,7 +240,7 @@ iframe::-webkit-scrollbar { display: none; }
   margin-bottom: 3px;
 }
 .m9-hero .m9-card b {
-  font: 600 clamp(14px, 1.4vw, 19px)/1.05 Oswald, "Arial Narrow", Impact, sans-serif;
+  font: 700 clamp(14px, 1.35vw, 18px)/1.1 'Inter', sans-serif;
   text-transform: uppercase;
 }
 .m9-hero .m9-ctrl {
@@ -271,7 +279,7 @@ iframe::-webkit-scrollbar { display: none; }
 .m9-hero .m9-num {
   right: clamp(20px, 5vw, 64px);
   bottom: clamp(28px, 5vh, 56px);
-  font: 600 clamp(34px, 4vw, 56px)/1 Oswald, "Arial Narrow", Impact, sans-serif;
+  font: 700 clamp(34px, 4vw, 54px)/1 'Inter', sans-serif;
 }
 
 @media (max-width: 760px) {
@@ -307,7 +315,7 @@ iframe::-webkit-scrollbar { display: none; }
     0 6px 16px rgba(17, 24, 39, 0.07),
     0 1px 3px rgba(184, 136, 70, 0.14);
   color: #111827;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -342,4 +350,82 @@ iframe::-webkit-scrollbar { display: none; }
 }
 .m9-liquid-btn:active {
   transform: scale(0.98);
+}
+
+/* Services page animations (white + gold theme) */
+@keyframes m9-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes m9-badge-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  70% {
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.m9-service-card {
+  animation: m9-card-enter 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 220ms ease,
+              border-color 220ms ease;
+}
+
+.m9-service-card:hover {
+  transform: translateY(-4px);
+  border-color: #B88846 !important;
+  box-shadow: 0 12px 28px rgba(184, 136, 70, 0.14), 0 3px 8px rgba(17, 24, 39, 0.05) !important;
+}
+
+.m9-service-icon {
+  transition: transform 220ms ease, background-color 220ms ease, color 220ms ease;
+}
+
+.m9-service-card:hover .m9-service-icon {
+  transform: scale(1.08);
+  background-color: #F9F3E8 !important;
+  color: #B88846 !important;
+}
+
+.m9-service-added {
+  animation: m9-badge-pop 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.m9-service-btn {
+  transition: transform 160ms ease, background-color 180ms ease, box-shadow 180ms ease, opacity 180ms ease;
+}
+
+.m9-service-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(184, 136, 70, 0.25);
+}
+
+.m9-service-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .m9-service-card,
+  .m9-service-added {
+    animation: none;
+  }
+  .m9-service-card,
+  .m9-service-icon,
+  .m9-service-btn {
+    transition: none;
+  }
 }

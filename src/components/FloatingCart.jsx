@@ -12,13 +12,13 @@ function Cart({ onClose }) {
   const featList  = additionalFeatures.map(id => FEATURES_CONFIG.find(f => f.id === id)).filter(Boolean);
 
   const GOLD = '#B88846';
-  const dt = { fontFamily: 'Poppins, sans-serif', fontSize: 10, fontWeight: 600, color: '#6B7280', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: 8 };
-  const empty = { fontFamily: 'Poppins, sans-serif', fontSize: 12, color: '#9CA3AF', fontStyle: 'italic' };
+  const dt = { fontFamily: "'Inter', sans-serif", fontSize: 10, fontWeight: 600, color: '#6B7280', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: 8 };
+  const empty = { fontFamily: "'Inter', sans-serif", fontSize: 12, color: '#9CA3AF', fontStyle: 'italic' };
 
   function ItemRow({ label, onRemove }) {
     return (
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '6px 10px', borderRadius: 8, background: '#F9FAFB', border: '1px solid #E5E7EB', marginBottom: 6 }}>
-        <span style={{ fontFamily: 'Poppins, sans-serif', fontSize: 12, color: '#111827', flex: 1 }}>{label}</span>
+        <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 12, color: '#111827', flex: 1 }}>{label}</span>
         <button onClick={onRemove} title="Remove" style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#BA1A1A', display: 'flex', alignItems: 'center', padding: '0 0 0 8px', flexShrink: 0 }}>
           <span className="material-symbols-outlined" style={{ fontSize: 16 }}>close</span>
         </button>
@@ -36,7 +36,7 @@ function Cart({ onClose }) {
         <div style={{ padding: '20px 20px 16px', borderBottom: '1px solid #E5E7EB', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <span className="material-symbols-outlined" style={{ fontSize: 20, color: GOLD }}>shopping_bag</span>
-            <span style={{ fontFamily: '"Playfair Display", serif', fontSize: 17, fontWeight: 600, color: '#111827' }}>Your Selections</span>
+            <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 17, fontWeight: 700, color: '#111827' }}>Your Selections</span>
           </div>
           <button onClick={onClose} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#6B7280', display: 'flex', alignItems: 'center' }}>
             <span className="material-symbols-outlined" style={{ fontSize: 22 }}>close</span>
@@ -77,7 +77,7 @@ function Cart({ onClose }) {
         </div>
         {/* Footer note */}
         <div style={{ padding: '14px 20px', borderTop: '1px solid #E5E7EB', background: '#FFFFFF' }}>
-          <p style={{ fontFamily: 'Poppins, sans-serif', fontSize: 11, color: '#6B7280', lineHeight: 1.6, margin: 0 }}>
+          <p style={{ fontFamily: "'Inter', sans-serif", fontSize: 11, color: '#6B7280', lineHeight: 1.6, margin: 0 }}>
             Selections update as you progress through each step.
           </p>
         </div>
@@ -144,7 +144,7 @@ export default function FloatingCart() {
               borderRadius: 10,
               background: '#111827',
               color: '#fff',
-              fontFamily: 'Poppins, sans-serif',
+              fontFamily: "'Inter', sans-serif",
               fontSize: 11,
               fontWeight: 700,
               display: 'inline-flex',

@@ -7,11 +7,11 @@ const GOLD = '#B88846';
 const inputStyle = (err) => ({
   width: '100%', padding: '10px 14px', borderRadius: 8, boxSizing: 'border-box',
   border: `1px solid ${err ? '#BA1A1A' : '#E5E7EB'}`,
-  background: '#FFFFFF', fontFamily: 'Poppins, sans-serif', fontSize: 13, color: '#111827', outline: 'none',
+  background: '#FFFFFF', fontFamily: "'Inter', sans-serif", fontSize: 13, color: '#111827', outline: 'none',
 });
 
-const labelStyle = { fontFamily: 'Poppins, sans-serif', fontSize: 13, fontWeight: 500, color: '#111827', marginBottom: 6, display: 'block' };
-const errStyle = { fontFamily: 'Poppins, sans-serif', fontSize: 11, color: '#BA1A1A', marginTop: 4 };
+const labelStyle = { fontFamily: "'Inter', sans-serif", fontSize: 13, fontWeight: 500, color: '#111827', marginBottom: 6, display: 'block' };
+const errStyle = { fontFamily: "'Inter', sans-serif", fontSize: 11, color: '#BA1A1A', marginTop: 4 };
 
 function Field({ label, required, error, children }) {
   return (
@@ -59,7 +59,7 @@ export default function CustomerDetailsPage() {
   return (
     <div style={{ padding: '28px 32px 40px', width: '100%' }}>
       <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: 16 }}>
-        <span style={{ fontFamily: 'Poppins, sans-serif', fontSize: 12, color: '#BA1A1A' }}>* indicates required field</span>
+        <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 12, color: '#BA1A1A' }}>* indicates required field</span>
       </div>
 
       <div style={{ background: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: 12, padding: '28px 24px', boxShadow: '0 1px 4px rgba(0,0,0,0.05)' }}>
@@ -104,12 +104,12 @@ export default function CustomerDetailsPage() {
       </div>
 
       <div style={{ marginTop: 32, borderTop: '1px solid #E5E7EB', padding: '20px 0 0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <button style={{ display: 'inline-flex', alignItems: 'center', gap: 6, padding: '10px 20px', borderRadius: 8, background: '#FFFFFF', color: '#111827', fontFamily: 'Poppins, sans-serif', fontSize: 14, fontWeight: 500, border: '1px solid #E5E7EB', cursor: 'pointer' }}
+        <button style={{ display: 'inline-flex', alignItems: 'center', gap: 6, padding: '10px 20px', borderRadius: 8, background: '#FFFFFF', color: '#111827', fontFamily: "'Inter', sans-serif", fontSize: 14, fontWeight: 500, border: '1px solid #E5E7EB', cursor: 'pointer' }}
           onClick={() => navigate('/estimation')}>
           <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_back</span>
           Back
         </button>
-        <button style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '10px 28px', borderRadius: 8, background: GOLD, color: '#FFFFFF', fontFamily: 'Poppins, sans-serif', fontSize: 14, fontWeight: 600, border: 'none', cursor: 'pointer' }}
+        <button style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '10px 28px', borderRadius: 8, background: GOLD, color: '#FFFFFF', fontFamily: "'Inter', sans-serif", fontSize: 14, fontWeight: 600, border: 'none', cursor: 'pointer' }}
           onClick={handleContinue}>
           Continue
           <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_forward</span>

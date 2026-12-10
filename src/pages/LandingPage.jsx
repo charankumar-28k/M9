@@ -250,7 +250,9 @@ export default function LandingPage() {
   return (
     <div id="top" style={{ background: '#FFFFFF', minHeight: '100vh' }}>
       <header className="m9-landing-header">
-        <a className="m9-logo" href="#top">Memories 9</a>
+        <a className="m9-logo" href="#top" aria-label="Memories 9">
+          <img src="/memories-9-logo.png" alt="Memories 9" className="m9-logo-img" />
+        </a>
         <nav aria-label="Main">
           <a href="#events" onClick={scrollToEvents}>Book a date</a>
         </nav>

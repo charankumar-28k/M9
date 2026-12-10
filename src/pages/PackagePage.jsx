@@ -17,15 +17,15 @@ const S = {
   cardInner: { padding: '20px 16px', display: 'flex', flexDirection: 'column', gap: 12, height: '100%', boxSizing: 'border-box' },
   iconRow: { display: 'flex', alignItems: 'center', justifyContent: 'space-between' },
   iconWrap: (luxury) => ({ width: 44, height: 44, borderRadius: '50%', background: luxury ? RED : '#F3F4F6', color: luxury ? '#fff' : '#111827', display: 'flex', alignItems: 'center', justifyContent: 'center' }),
-  luxBadge: { fontFamily: 'Poppins, sans-serif', fontSize: 11, fontWeight: 600, background: RED, color: '#fff', borderRadius: 20, padding: '3px 10px' },
-  name: (luxury) => ({ fontFamily: '"Playfair Display", serif', fontSize: 20, fontWeight: 700, color: luxury ? RED : '#111827', marginBottom: 4 }),
-  desc: { fontFamily: 'Poppins, sans-serif', fontSize: 12, color: '#6B7280', lineHeight: 1.5 },
+  luxBadge: { fontFamily: "'Inter', sans-serif", fontSize: 11, fontWeight: 600, background: RED, color: '#fff', borderRadius: 20, padding: '3px 10px' },
+  name: (luxury) => ({ fontFamily: "'Inter', sans-serif", fontSize: 20, fontWeight: 700, color: luxury ? RED : '#111827', marginBottom: 4 }),
+  desc: { fontFamily: "'Inter', sans-serif", fontSize: 12, color: '#6B7280', lineHeight: 1.5 },
   list: { listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 6, borderTop: '1px solid #E5E7EB', paddingTop: 12, flex: 1 },
-  listItem: { display: 'flex', alignItems: 'flex-start', gap: 6, fontFamily: 'Poppins, sans-serif', fontSize: 12, color: '#111827' },
-  addBtn: { marginTop: 8, width: '100%', padding: '8px 0', borderRadius: 7, background: GOLD, color: '#FFFFFF', fontFamily: 'Poppins, sans-serif', fontSize: 12, fontWeight: 600, border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5 },
-  note: { marginTop: 20, padding: '12px 16px', borderRadius: 8, background: '#F9FAFB', border: '1px solid #E5E7EB', display: 'flex', alignItems: 'flex-start', gap: 8, fontFamily: 'Poppins, sans-serif', fontSize: 12, color: '#374151', lineHeight: 1.5 },
+  listItem: { display: 'flex', alignItems: 'flex-start', gap: 6, fontFamily: "'Inter', sans-serif", fontSize: 12, color: '#111827' },
+  addBtn: { marginTop: 8, width: '100%', padding: '8px 0', borderRadius: 7, background: GOLD, color: '#FFFFFF', fontFamily: "'Inter', sans-serif", fontSize: 12, fontWeight: 600, border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5 },
+  note: { marginTop: 20, padding: '12px 16px', borderRadius: 8, background: '#F9FAFB', border: '1px solid #E5E7EB', display: 'flex', alignItems: 'flex-start', gap: 8, fontFamily: "'Inter', sans-serif", fontSize: 12, color: '#374151', lineHeight: 1.5 },
   footer: { marginTop: 32, borderTop: '1px solid #E5E7EB', padding: '20px 0 0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' },
-  backBtn: { display: 'inline-flex', alignItems: 'center', gap: 6, padding: '10px 20px', borderRadius: 8, background: '#FFFFFF', color: '#111827', fontFamily: 'Poppins, sans-serif', fontSize: 14, fontWeight: 500, border: '1px solid #E5E7EB', cursor: 'pointer' },
+  backBtn: { display: 'inline-flex', alignItems: 'center', gap: 6, padding: '10px 20px', borderRadius: 8, background: '#FFFFFF', color: '#111827', fontFamily: "'Inter', sans-serif", fontSize: 14, fontWeight: 500, border: '1px solid #E5E7EB', cursor: 'pointer' },
 };
 
 export default function PackagePage() {
@@ -48,7 +48,7 @@ export default function PackagePage() {
                   </div>
                   {!sel && luxury && <span style={S.luxBadge}>Signature</span>}
                   {sel && (
-                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 3, padding: '2px 8px', borderRadius: 20, background: GOLD, fontFamily: 'Poppins, sans-serif', fontSize: 10, fontWeight: 600, color: '#FFFFFF' }}>
+                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 3, padding: '2px 8px', borderRadius: 20, background: GOLD, fontFamily: "'Inter', sans-serif", fontSize: 10, fontWeight: 600, color: '#FFFFFF' }}>
                       <span className="material-symbols-outlined" style={{ fontSize: 12 }}>check</span> Added
                     </span>
                   )}

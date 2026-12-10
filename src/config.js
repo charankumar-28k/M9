@@ -1,3 +1,6 @@
+const assetModules = import.meta.glob('./assets/*.png', { eager: true, import: 'default' });
+const asset = (name) => assetModules[`./assets/${name}`];
+
 export const EVENTS_CONFIG = [
   { id: 'wedding',     name: 'Wedding Memories',     description: 'Sacred rituals, joyful ceremonies, and timeless wedding celebrations.',          image: '/wedding C.png' },
   { id: 'puberty',     name: 'Puberty Memories',     description: 'Traditional coming-of-age ceremonies captured with grace and respect.',           image: '/puberty C.png' },
@@ -11,25 +14,25 @@ export const EVENTS_CONFIG = [
 ];
 
 export const SERVICES_CONFIG = [
-  { id: 'traditional-photo',   name: 'Traditional Photography',          icon: 'photo_camera',        description: 'Classic, posed coverage of every ceremony, ritual, and family group.' },
-  { id: 'traditional-video',   name: 'Traditional Videography',          icon: 'videocam',            description: 'Complete chronological video recording of your event from start to finish.' },
-  { id: 'candid-photo',        name: 'Candid Photography',               icon: 'auto_awesome',        description: 'Unscripted, emotional storytelling capturing genuine expressions and details.' },
-  { id: 'candid-video',        name: 'Candid Videography',               icon: 'movie_filter',        description: 'Artistic documentary-style video focused on natural moments and atmosphere.' },
-  { id: 'cinematic-film',      name: 'Cinematic Wedding Film',           icon: 'theaters',            description: 'Richly colour-graded, narrative-driven film crafted like a timeless short feature.' },
-  { id: 'drone-shots',         name: 'Drone / Helicopter Shots',         icon: 'flight',              description: 'Sweeping aerial perspectives of your venue, processions, and outdoor gatherings.' },
-  { id: 'led-board',           name: 'LED Board Services',               icon: 'tv',                  description: 'High-clarity venue LED display screens for live ceremony viewing and reels.' },
-  { id: 'pre-wedding',         name: 'Pre-Wedding Photography',          icon: 'favorite',            description: 'Styled romantic couple session at scenic locations ahead of the main day.' },
-  { id: 'live-streaming',      name: 'Live Event Streaming',             icon: 'cast',                description: 'Private, reliable multi-camera broadcast for loved ones joining remotely.' },
-  { id: 'album-design',        name: 'Album Design & Printing',          icon: 'menu_book',           description: 'Bespoke layflat heirloom albums curated and printed on archival paper.' },
-  { id: 'photo-frames',        name: 'Photo Frame Collections',          icon: 'filter_frames',       description: 'Museum-grade framed prints ready to display in your home.' },
-  { id: 'highlight-videos',    name: 'Event Highlight Videos',           icon: 'play_circle',         description: 'Crisp, shareable highlight reels set to curated music.' },
-  { id: 'couple-portrait',     name: 'Couple Portrait Photography',      icon: 'portrait',            description: 'Editorial portrait sessions celebrating connection, attire, and light.' },
-  { id: 'instant-prints',      name: 'Instant Photography / On-Spot Prints', icon: 'print',          description: 'Immediate on-venue photo prints for guests to take home as keepsakes.' },
-  { id: 'maternity-portrait',  name: 'Maternity Photography',            icon: 'pregnant_woman',      description: 'Soft, flattering portrait sessions tailored for expectant mothers.' },
-  { id: 'newborn-portrait',    name: 'Newborn Photography',              icon: 'child_care',          description: 'Gentle, unhurried studio or home sessions designed around baby comfort.' },
-  { id: 'family-portrait',     name: 'Family Portrait Photography',      icon: 'groups',              description: 'Guided multi-generational portraits balancing classic posing and warmth.' },
-  { id: 'corporate-photo',     name: 'Event Photography',                icon: 'business_center',     description: 'Polished coverage of keynotes, panels, networking, and brand moments.' },
-  { id: 'corporate-video',     name: 'Event Videography',                icon: 'video_camera_front',  description: 'Crisp multi-angle audio and video capture for talks and summits.' },
+  { id: 'traditional-photo',   name: 'Traditional Photography',            icon: 'photo_camera',        description: 'Classic, posed coverage of every ceremony, ritual, and family group.',            images: [asset('Traditional Photography.png'), '/Traditional Photography -1.jpg'] },
+  { id: 'traditional-video',   name: 'Traditional Videography',            icon: 'videocam',            description: 'Complete chronological video recording of your event from start to finish.',      images: [asset('Traditional Videography.png'), '/Traditional Videography-1.jpg'] },
+  { id: 'candid-photo',        name: 'Candid Photography',                 icon: 'auto_awesome',        description: 'Unscripted, emotional storytelling capturing genuine expressions and details.',   images: [asset('Candid Photography.png'), '/Candid Photography-1.jpg', '/Candid Photography-2.jpg'] },
+  { id: 'candid-video',        name: 'Candid Videography',                 icon: 'movie_filter',        description: 'Artistic documentary-style video focused on natural moments and atmosphere.',     images: [asset('Candid Videography.png'), '/Candid Videography -1.jpg'] },
+  { id: 'cinematic-film',      name: 'Cinematic Wedding Film',             icon: 'theaters',            description: 'Richly colour-graded, narrative-driven film crafted like a timeless short feature.', images: [asset('Cinematic Wedding Film.png'), '/hero-2.jpg'] },
+  { id: 'drone-shots',         name: 'Drone / Helicopter Shots',           icon: 'flight',              description: 'Sweeping aerial perspectives of your venue, processions, and outdoor gatherings.', images: [asset('Drone - Helicopter Shots.png'), '/Drone-1.jpg', '/Drone-1.png'] },
+  { id: 'led-board',           name: 'LED Board Services',                 icon: 'tv',                  description: 'High-clarity venue LED display screens for live ceremony viewing and reels.',      images: [asset('LED Board Services.png'), '/LED Board Services-1.jpg'] },
+  { id: 'pre-wedding',         name: 'Pre-Wedding Photography',            icon: 'favorite',            description: 'Styled romantic couple session at scenic locations ahead of the main day.',        images: [asset('Pre-Wedding Photography.png'), '/wedding M.jpg'] },
+  { id: 'live-streaming',      name: 'Live Event Streaming',               icon: 'cast',                description: 'Private, reliable multi-camera broadcast for loved ones joining remotely.',        images: [asset('Live Event Streaming.png'), '/STREAM -1.jpg'] },
+  { id: 'album-design',        name: 'Album Design & Printing',            icon: 'menu_book',           description: 'Bespoke layflat heirloom albums curated and printed on archival paper.',           images: [asset('Album Design & Printing.png'), '/Album Design & Printing-1.jpg', '/Album Design & Printing-2.jpg'] },
+  { id: 'photo-frames',        name: 'Photo Frame Collections',            icon: 'filter_frames',       description: 'Museum-grade framed prints ready to display in your home.',                      images: [asset('Photo Frame Collections.png'), '/hero-4.jpg'] },
+  { id: 'highlight-videos',    name: 'Event Highlight Videos',             icon: 'play_circle',         description: 'Crisp, shareable highlight reels set to curated music.',                          images: [asset('Event Highlight Videos.png'), '/EVENT HIGHLIGHT -1.jpg'] },
+  { id: 'couple-portrait',     name: 'Couple Portrait Photography',        icon: 'portrait',            description: 'Editorial portrait sessions celebrating connection, attire, and light.',           images: [asset('Couple Portrait Photography.png'), '/Couple Portrait Photography-1.jpg', '/Couple Portrait Photography-2.jpg'] },
+  { id: 'instant-prints',      name: 'Instant Photography / On-Spot Prints', icon: 'print',             description: 'Immediate on-venue photo prints for guests to take home as keepsakes.',          images: [asset('Instant Photography - On-Spot Prints.png'), '/Instant Photography -1.jpg', '/Instant Photography -2.jpg'] },
+  { id: 'maternity-portrait',  name: 'Maternity Photography',              icon: 'pregnant_woman',      description: 'Soft, flattering portrait sessions tailored for expectant mothers.',              images: [asset('Maternity Photography.png'), '/Maternity Photography-1.jpg', '/Maternity Photography-2.jpg', '/Maternity Photography-3.jpg'] },
+  { id: 'newborn-portrait',    name: 'Newborn Photography',                icon: 'child_care',          description: 'Gentle, unhurried studio or home sessions designed around baby comfort.',          images: [asset('Newborn Photography.png'), '/new born C.png'] },
+  { id: 'family-portrait',     name: 'Family Portrait Photography',        icon: 'groups',              description: 'Guided multi-generational portraits balancing classic posing and warmth.',        images: [asset('Family Portrait Photography.png'), '/family C.png'] },
+  { id: 'corporate-photo',     name: 'Event Photography',                  icon: 'business_center',     description: 'Polished coverage of keynotes, panels, networking, and brand moments.',           images: [asset('Event Photography.png'), '/Event Photography-1.jpg', '/Event Photography-2.jpg', '/Event Photography-3.jpg', '/EP-1.jpg', '/EP-2.jpg', '/EP-3.jpg', '/EP-4.jpg', '/EP-5.jpg'] },
+  { id: 'corporate-video',     name: 'Event Videography',                  icon: 'video_camera_front',  description: 'Crisp multi-angle audio and video capture for talks and summits.',                images: [asset('Event Videography.png'), '/Event videography-1.jpg', '/Event videography-2.jpg', '/EV-1.jpg', '/EV-2.jpg'] },
 ];
 
 export const EVENT_RECOMMENDED = {
@@ -45,18 +48,18 @@ export const EVENT_RECOMMENDED = {
 };
 
 export const FEATURES_CONFIG = [
-  { id: 'led-wall',          name: 'LED Wall / Display Setup',      icon: 'monitor',          description: 'Large-format venue LED walls for seamless live feeds and photo montages.' },
-  { id: 'stage-setup',       name: 'Stage Photography Setup',       icon: 'lightbulb',        description: 'Studio-grade stage lighting rigs for crisp, flattering portraits on stage.' },
-  { id: 'crane-jib',         name: 'Crane / Jib Camera Coverage',   icon: 'videocam',         description: 'Sweeping elevated camera movements across grand mandaps and halls.' },
-  { id: 'drone-cinema',      name: 'Drone Cinematography',          icon: 'flight_takeoff',   description: 'Stabilised 4K aerial cinematography for dramatic venue reveals.' },
-  { id: 'live-stream-feat',  name: 'Live Event Streaming',          icon: 'podcasts',         description: 'Dedicated private streaming link with crisp audio for distant family.' },
-  { id: 'same-day-delivery', name: 'Same-Day Photo Delivery',       icon: 'bolt',             description: 'Curated same-day digital gallery ready to share before the night ends.' },
-  { id: 'premium-album',     name: 'Premium Photo Album',           icon: 'auto_stories',     description: 'Hand-bound archival album with linen or velvet cover finishes.' },
-  { id: 'custom-frames',     name: 'Custom Photo Frames',           icon: 'crop_original',    description: 'Bespoke wooden and antique-gold frames tailored to your interiors.' },
-  { id: 'teaser-video',      name: 'Event Teaser Video',            icon: 'movie',            description: 'Fast-turnaround atmospheric teaser film capturing the event essence.' },
-  { id: 'full-film',         name: 'Full-Length Event Film',        icon: 'hd',               description: 'Comprehensive documentary-length edit preserving every speech and ritual.' },
-  { id: 'instant-printing',  name: 'Instant Photo Printing',        icon: 'local_printshop',  description: 'On-site print booth delivering crisp guest portraits in moments.' },
-  { id: 'custom-gifts',      name: 'Customised Photo Gifts',        icon: 'card_giftcard',    description: 'Personalised photo keepsakes and thank-you cards for your guests.' },
+  { id: 'led-wall',          name: 'LED Wall / Display Setup',      icon: 'monitor',          description: 'Large-format venue LED walls for seamless live feeds and photo montages.',      images: [asset('LED Board Services.png'), '/LED Board Services-1.jpg'] },
+  { id: 'stage-setup',       name: 'Stage Photography Setup',       icon: 'lightbulb',        description: 'Studio-grade stage lighting rigs for crisp, flattering portraits on stage.',     images: [asset('Stage Photography Setup.png'), '/EV-1.jpg'] },
+  { id: 'crane-jib',         name: 'Crane / Jib Camera Coverage',   icon: 'videocam',         description: 'Sweeping elevated camera movements across grand mandaps and halls.',             images: [asset('Crane - Jib Camera Coverage.png'), '/Crane -1.jpg'] },
+  { id: 'drone-cinema',      name: 'Drone Cinematography',          icon: 'flight_takeoff',   description: 'Stabilised 4K aerial cinematography for dramatic venue reveals.',                images: [asset('Drone Cinematography.png'), '/Drone-1.jpg', '/Drone-1.png'] },
+  { id: 'live-stream-feat',  name: 'Live Event Streaming',          icon: 'podcasts',         description: 'Dedicated private streaming link with crisp audio for distant family.',          images: [asset('Live Event Streaming.png'), '/STREAM -1.jpg'] },
+  { id: 'same-day-delivery', name: 'Same-Day Photo Delivery',       icon: 'bolt',             description: 'Curated same-day digital gallery ready to share before the night ends.',         images: ['/EP-5.jpg'] },
+  { id: 'premium-album',     name: 'Premium Photo Album',           icon: 'auto_stories',     description: 'Hand-bound archival album with linen or velvet cover finishes.',                 images: [asset('Album Design & Printing.png'), '/Album Design & Printing-1.jpg', '/Album Design & Printing-2.jpg'] },
+  { id: 'custom-frames',     name: 'Custom Photo Frames',           icon: 'crop_original',    description: 'Bespoke wooden and antique-gold frames tailored to your interiors.',             images: [asset('Photo Frame Collections.png'), '/hero-4.jpg'] },
+  { id: 'teaser-video',      name: 'Event Teaser Video',            icon: 'movie',            description: 'Fast-turnaround atmospheric teaser film capturing the event essence.',            images: [asset('Event Teaser Video.png'), '/Event Teaser Video-1.jpg'] },
+  { id: 'full-film',         name: 'Full-Length Event Film',        icon: 'hd',               description: 'Comprehensive documentary-length edit preserving every speech and ritual.',      images: [asset('Full-Length Event Film.png'), '/Full-Length Event Film -1.jpg', '/Full-Length Event Film-1.png', '/Full-Length Event Film-2.jpg'] },
+  { id: 'instant-printing',  name: 'Instant Photo Printing',        icon: 'local_printshop',  description: 'On-site print booth delivering crisp guest portraits in moments.',               images: [asset('Instant Photography - On-Spot Prints.png'), '/Instant Photography -1.jpg', '/Instant Photography -2.jpg'] },
+  { id: 'custom-gifts',      name: 'Customised Photo Gifts',        icon: 'card_giftcard',    description: 'Personalised photo keepsakes and thank-you cards for your guests.',             images: ['/Album Design & Printing-1.jpg', '/Instant Photography -1.jpg'] },
 ];
 
 export const PACKAGES_CONFIG = [

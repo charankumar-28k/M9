@@ -19,8 +19,8 @@ const S = {
   imgWrap: { position: 'relative', aspectRatio: '4/3', background: '#F9FAFB', overflow: 'hidden' },
   img: { width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 25%', display: 'block' },
   body: { padding: '14px 16px 16px', display: 'flex', flexDirection: 'column', flex: 1 },
-  name: { fontFamily: '"Playfair Display", serif', fontSize: 17, fontWeight: 600, color: '#111827', marginBottom: 4 },
-  desc: { fontFamily: 'Poppins, sans-serif', fontSize: 13, color: '#6B7280', lineHeight: 1.5, marginBottom: 14, flex: 1 },
+  name: { fontFamily: "'Inter', sans-serif", fontSize: 17, fontWeight: 700, color: '#111827', marginBottom: 4 },
+  desc: { fontFamily: "'Inter', sans-serif", fontSize: 13, color: '#6B7280', lineHeight: 1.5, marginBottom: 14, flex: 1 },
 };
 
 export default function EventPage() {

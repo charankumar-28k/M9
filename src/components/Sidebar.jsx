@@ -36,9 +36,7 @@ export default function Sidebar({ currentPath, sticky = false }) {
         }}>
           <span className="material-symbols-outlined" style={{ fontSize: 16 }}>photo_camera</span>
         </span>
-        <span style={{ fontFamily: '"Great Vibes", cursive', fontSize: 24, color: '#111827', lineHeight: 1 }}>
-          Memories 9
-        </span>
+        <img src="/memories-9-logo.png" alt="Memories 9" style={{ height: 24, width: 'auto', display: 'block' }} />
       </div>
 
       <ol style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 4, padding: '0 12px' }}>
@@ -62,7 +60,7 @@ export default function Sidebar({ currentPath, sticky = false }) {
                 <span style={{
                   width: 32, height: 32, borderRadius: '50%',
                   display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-                  fontSize: 13, fontFamily: 'Poppins, sans-serif', fontWeight: 600, flexShrink: 0,
+                  fontSize: 13, fontFamily: "'Inter', sans-serif", fontWeight: 600, flexShrink: 0,
                   border: isActive || isCompleted ? '2px solid #B88846' : '1.5px solid #E5E7EB',
                   background: isActive || isCompleted ? '#B88846' : '#FFFFFF',
                   color: isActive || isCompleted ? '#FFFFFF' : '#6B7280',
@@ -73,7 +71,7 @@ export default function Sidebar({ currentPath, sticky = false }) {
                     : step.id}
                 </span>
                 <span style={{
-                  fontFamily: 'Poppins, sans-serif', fontSize: 13,
+                  fontFamily: "'Inter', sans-serif", fontSize: 13,
                   fontWeight: isActive ? 600 : 400,
                   color: isActive ? '#111827' : isCompleted ? '#374151' : '#6B7280',
                 }}>
